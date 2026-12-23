@@ -68,7 +68,7 @@ r <- melt_spectra(australia, attr = 'fact')
 # Create plot
 library(ggplot2)
 p <- ggplot(r) + 
-  geom_line(aes(x=wl, y=nir, group=id, colour=fact)) + 
+  geom_line(aes(x=wl, y=nir, group=sr_no, colour=fact)) + 
   theme_bw()
 print(p)
 }
